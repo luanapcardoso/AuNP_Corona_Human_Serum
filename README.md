@@ -19,10 +19,6 @@ The cellular profiling workflows distinguish four treatment groups:
 - **AuNP + Healthy Serum:** Gold nanoparticles coated with a protein corona derived from healthy human serum.
 - **AuNP + Breast Cancer Serum:** Gold nanoparticles coated with a protein corona derived from the serum of patients with breast cancer.
 
-The original serum identifiers are retained where available to distinguish the three healthy donors and three breast cancer donors.
-
-Individual breast cancer serum samples represent HER2-positive, triple-negative, and hormone receptor-positive conditions. These individual samples do not constitute replicated breast cancer subtype groups.
-
 The experimental design varies according to the analytical approach:
 
 - **Cell Painting:** Morphological profiling and comparison between treatments.
